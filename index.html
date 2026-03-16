@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ilham Amhamdi — Étudiante en Marketing Digital & UX Design. Portfolio présentant mes compétences, projets et expériences.">
+    <meta name="author" content="Ilham Amhamdi">
+    <title>Ilham Amhamdi — Marketing Digital & UX</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Google Fonts — DM Serif + Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">ilham<span class="brand-dot">.a</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <i class="bi bi-grid-3x3-gap-fill"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#apropos">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#parcours">Parcours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ HERO — Split Layout ============ -->
+    <section id="accueil" class="hero">
+        <div class="container-fluid p-0">
+            <div class="row g-0 min-vh-100">
+                <!-- LEFT: Profile Photo + Visual Grid -->
+                <div class="col-lg-5 hero-left d-flex flex-column">
+                    <!-- Profile Photo (falls back to placeholder if no image) -->
+                    <div class="hero-photo-area">
+                        <div class="profile-frame">
+                            <img src="assets/img/profile.jpeg" alt="Ilham Amhamdi" class="profile-img"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="profile-placeholder" style="display:none;">
+                                <i class="bi bi-person"></i>
+                                <span>IA</span>
+                            </div>
+                            <div class="profile-ring"></div>
+                        </div>
+                    </div>
+                    <!-- Visual Grid -->
+                    <div class="hero-grid-area">
+                        <div class="hero-visual-grid">
+                            <div class="vg-box vg-1"><span>UX</span></div>
+                            <div class="vg-box vg-2"><span>Marketing</span></div>
+                            <div class="vg-box vg-3"><span>Design</span></div>
+                            <div class="vg-box vg-4"><i class="bi bi-palette2"></i></div>
+                            <div class="vg-box vg-5"><i class="bi bi-graph-up-arrow"></i></div>
+                            <div class="vg-box vg-6"><span>IA</span></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- RIGHT: Text Content -->
+                <div class="col-lg-7 hero-right d-flex align-items-center">
+                    <div class="hero-right-inner">
+                        <span class="hero-label">Portfolio 2025</span>
+                        <h1 class="hero-heading"><span class="letter-accent">I</span>lham<br><span class="letter-accent">A</span>mhamdi</h1>
+                        <p class="hero-subtitle">Étudiante en Marketing Digital<br>& Expérience Utilisateur</p>
+                        <p class="hero-bio">Passionnée par les nouvelles technologies, l'UX Design, le marketing digital et l'économie. Je conçois des expériences centrées sur les besoins des utilisateurs.</p>
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn btn-rose">
+                                <i class="bi bi-arrow-right me-2"></i>Me Contacter
+                            </a>
+                            <a href="assets/cv/Ilham_Amhamdi_CV.pdf" download="Ilham_Amhamdi_CV.pdf" class="btn btn-outline-rose">
+                                <i class="bi bi-download me-2"></i>Mon CV
+                            </a>
+                        </div>
+                        <div class="hero-links">
+                            <a href="mailto:ilham.amhamdi.66@edu.uiz.ac.ma"><i class="bi bi-envelope"></i></a>
+                            <a href="https://www.linkedin.com/in/ilham-amhamdi-6b945b334/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+                            <a href="https://github.com/elhvm73" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section id="apropos" class="section-pad bg-blush">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="split-header">
+                        <span class="sh-label">À Propos</span>
+                        <div class="sh-line"></div>
+                    </div>
+                    <div class="row g-5 mt-3">
+                        <div class="col-lg-7">
+                            <h2 class="serif-heading">Concevoir des expériences<br><span class="text-rose">centrées utilisateur</span></h2>
+                            <p class="body-text mt-4">Actuellement en deuxième année de DUT Marketing Digital et Expérience Utilisateur à l'École Supérieure de Technologie de Dakhla, je développe mes compétences dans la conception d'interfaces, la recherche utilisateur et les stratégies digitales.</p>
+                            <p class="body-text">Mon objectif est de combiner UX Design, marketing digital et stratégie économique pour créer des produits numériques performants et centrés sur les besoins réels des utilisateurs.</p>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="about-stats-grid">
+                                <div class="stat-card">
+                                    <span class="stat-icon"><i class="bi bi-palette"></i></span>
+                                    <h3>UX Design</h3>
+                                    <p>Figma, Prototypage, Research</p>
+                                </div>
+                                <div class="stat-card">
+                                    <span class="stat-icon"><i class="bi bi-megaphone"></i></span>
+                                    <h3>Marketing</h3>
+                                    <p>SEO, Social Media, Email</p>
+                                </div>
+                                <div class="stat-card">
+                                    <span class="stat-icon"><i class="bi bi-code-slash"></i></span>
+                                    <h3>Dev Web</h3>
+                                    <p>HTML, CSS, Bootstrap, Python</p>
+                                </div>
+                                <div class="stat-card">
+                                    <span class="stat-icon"><i class="bi bi-briefcase"></i></span>
+                                    <h3>Business</h3>
+                                    <p>Comptabilité, Gestion, Finance</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES — Bento Grid ============ -->
+    <section id="competences" class="section-pad bg-mahogany">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="split-header light">
+                        <span class="sh-label">Compétences</span>
+                        <div class="sh-line"></div>
+                    </div>
+                    <div class="bento-grid mt-4">
+                        <!-- UX Design -->
+                        <div class="bento-card bento-large">
+                            <div class="bento-icon"><i class="bi bi-brush"></i></div>
+                            <h4>UX Design & Dev Web</h4>
+                            <div class="bento-tags">
+                                <span>Figma</span><span>UX Research</span><span>Prototypage</span>
+                                <span>HTML</span><span>CSS</span><span>Python</span>
+                                <span>XML</span><span>Bootstrap</span><span>WordPress</span>
+                            </div>
+                        </div>
+                        <!-- Marketing -->
+                        <div class="bento-card bento-medium">
+                            <div class="bento-icon"><i class="bi bi-bar-chart-line"></i></div>
+                            <h4>Marketing Digital</h4>
+                            <div class="bento-tags">
+                                <span>Analyse de marché</span><span>Stratégie marketing</span>
+                                <span>Social Media</span><span>Email Marketing</span><span>Algorithmes</span>
+                            </div>
+                        </div>
+                        <!-- Design & Outils -->
+                        <div class="bento-card bento-small">
+                            <div class="bento-icon"><i class="bi bi-vector-pen"></i></div>
+                            <h4>Design & Outils</h4>
+                            <div class="bento-tags">
+                                <span>Photoshop</span><span>Canva</span><span>Web Design</span><span>Excel</span>
+                            </div>
+                        </div>
+                        <!-- Business -->
+                        <div class="bento-card bento-small">
+                            <div class="bento-icon"><i class="bi bi-cash-stack"></i></div>
+                            <h4>Gestion & Business</h4>
+                            <div class="bento-tags">
+                                <span>Comptabilité</span><span>Gestion d'entreprise</span>
+                                <span>Flux financiers</span>
+                            </div>
+                        </div>
+                        <!-- Langues -->
+                        <div class="bento-card bento-tiny">
+                            <div class="bento-icon"><i class="bi bi-translate"></i></div>
+                            <h4>Langues</h4>
+                            <div class="bento-tags">
+                                <span>Arabe</span><span>Français</span><span>Espagnol</span>
+                            </div>
+                        </div>
+                        <!-- Soft Skills -->
+                        <div class="bento-card bento-tiny">
+                            <div class="bento-icon"><i class="bi bi-stars"></i></div>
+                            <h4>Soft Skills</h4>
+                            <div class="bento-tags">
+                                <span>Créativité</span><span>Analyse</span><span>Teamwork</span><span>Adaptabilité</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PARCOURS — Horizontal Cards ============ -->
+    <section id="parcours" class="section-pad bg-blush">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="split-header">
+                        <span class="sh-label">Parcours</span>
+                        <div class="sh-line"></div>
+                    </div>
+                    <div class="row g-4 mt-4">
+                        <div class="col-md-6">
+                            <div class="path-card">
+                                <div class="path-badge">Formation</div>
+                                <div class="path-year">2025 — 2026</div>
+                                <h4>DUT Marketing Digital & UX</h4>
+                                <p>École Supérieure de Technologie de Dakhla (ESTD)</p>
+                                <small>Deuxième année — Spécialisation en marketing digital et expérience utilisateur</small>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="path-card">
+                                <div class="path-badge stage">Stage</div>
+                                <div class="path-year">2024</div>
+                                <h4>Stage en Comptabilité</h4>
+                                <p>Direction Régionale de la Santé — Dakhla</p>
+                                <small>Découverte des pratiques de gestion financière, application des notions de comptabilité et compréhension du business management</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJETS — Magazine Layout ============ -->
+    <section id="projets" class="section-pad bg-mahogany">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="split-header light">
+                        <span class="sh-label">Projets</span>
+                        <div class="sh-line"></div>
+                    </div>
+
+                    <!-- Projet 1 -->
+                    <div class="project-row mt-5">
+                        <div class="project-meta">
+                            <span class="project-num">01</span>
+                            <span class="project-type">PFE — MDEU</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Expérience Utilisateur Immersive pour les TPV</h3>
+                            <p>Conception d'une expérience UX immersive pour les travaux pratiques virtuels (TPV), appliquant les principes de l'UX Design au domaine pédagogique. Objectif : améliorer l'apprentissage grâce à la pédagogie expérientielle augmentée (PEA).</p>
+                            <div class="project-pills">
+                                <span>UX Design</span><span>Pédagogie</span><span>Immersif</span><span>Figma</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 2 -->
+                    <div class="project-row">
+                        <div class="project-meta">
+                            <span class="project-num">02</span>
+                            <span class="project-type">Étude de Marché</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Hôtel The View — Arabie Saoudite</h3>
+                            <p>Analyse du marché touristique, étude du positionnement et de la concurrence, identification des opportunités marketing et stratégiques pour un hôtel en Arabie Saoudite.</p>
+                            <div class="project-pills">
+                                <span>Market Analysis</span><span>Tourisme</span><span>Stratégie</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 3 -->
+                    <div class="project-row">
+                        <div class="project-meta">
+                            <span class="project-num">03</span>
+                            <span class="project-type">Recherche</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Call-to-Action (CTA) Psychology</h3>
+                            <p>Étude de la psychologie des Call-to-Action en marketing digital. Analyse des formulations — « Acheter maintenant », « Découvrir », « Commencer gratuitement » — et leur impact sur le comportement des utilisateurs et le taux de conversion.</p>
+                            <div class="project-pills">
+                                <span>Psychologie</span><span>Conversion</span><span>CTA</span><span>UX</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section-pad bg-blush">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="split-header">
+                        <span class="sh-label">Contact</span>
+                        <div class="sh-line"></div>
+                    </div>
+                    <div class="row g-4 mt-4 align-items-stretch">
+                        <div class="col-lg-5">
+                            <div class="contact-left h-100">
+                                <h2 class="serif-heading">Travaillons<br><span class="text-rose">ensemble</span></h2>
+                                <p class="body-text mt-3">N'hésitez pas à me contacter pour discuter de projets, d'opportunités de stage ou de toute collaboration.</p>
+                                <div class="contact-detail-list">
+                                    <div class="cd-item">
+                                        <i class="bi bi-envelope-at"></i>
+                                        <a href="mailto:ilham.amhamdi.66@edu.uiz.ac.ma">ilham.amhamdi.66@edu.uiz.ac.ma</a>
+                                    </div>
+                                    <div class="cd-item">
+                                        <i class="bi bi-linkedin"></i>
+                                        <a href="https://www.linkedin.com/in/ilham-amhamdi-6b945b334/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+                                    </div>
+                                    <div class="cd-item">
+                                        <i class="bi bi-github"></i>
+                                        <a href="https://github.com/elhvm73" target="_blank" rel="noopener noreferrer">github.com/elhvm73</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="contact-form-wrap h-100">
+                                <form id="contactForm" novalidate>
+                                    <div class="row g-3">
+                                        <div class="col-sm-6">
+                                            <input type="text" class="form-control rose-input" placeholder="Votre nom" required>
+                                            <div class="invalid-feedback">Veuillez entrer votre nom.</div>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <input type="email" class="form-control rose-input" placeholder="Votre email" required>
+                                            <div class="invalid-feedback">Veuillez entrer un email valide.</div>
+                                        </div>
+                                        <div class="col-12">
+                                            <input type="text" class="form-control rose-input" placeholder="Sujet">
+                                        </div>
+                                        <div class="col-12">
+                                            <textarea class="form-control rose-input" rows="5" placeholder="Votre message..." required></textarea>
+                                            <div class="invalid-feedback">Veuillez entrer un message.</div>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-rose w-100">
+                                                <i class="bi bi-send me-2"></i>Envoyer le Message
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <span>&copy; 2025 Ilham Amhamdi. Tous droits réservés.</span>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <div class="footer-links">
+                        <a href="mailto:ilham.amhamdi.66@edu.uiz.ac.ma"><i class="bi bi-envelope"></i></a>
+                        <a href="https://www.linkedin.com/in/ilham-amhamdi-6b945b334/" target="_blank"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/elhvm73" target="_blank"><i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Navbar scroll
+        const nav = document.getElementById('mainNav');
+        const navMenu = document.getElementById('navContent');
+        window.addEventListener('scroll', function () {
+            nav.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // Mobile bg
+        navMenu.addEventListener('show.bs.collapse', function () { nav.classList.add('scrolled'); });
+        navMenu.addEventListener('hidden.bs.collapse', function () {
+            if (window.scrollY <= 60) nav.classList.remove('scrolled');
+        });
+
+        // Close mobile nav
+        document.querySelectorAll('.nav-link').forEach(function (l) {
+            l.addEventListener('click', function () {
+                if (navMenu.classList.contains('show')) new bootstrap.Collapse(navMenu).hide();
+            });
+        });
+
+        // Form
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (!this.checkValidity()) { this.classList.add('was-validated'); }
+            else { this.reset(); this.classList.remove('was-validated'); alert('Merci ! Votre message a été envoyé.'); }
+        });
+
+        // Reveal
+        const io = new IntersectionObserver(function (es) {
+            es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); } });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.bento-card, .path-card, .project-row, .stat-card, .split-header, .contact-form-wrap, .cd-item').forEach(function (el) {
+            el.classList.add('reveal');
+            io.observe(el);
+        });
+    </script>
+</body>
+</html>
